@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram clone · static</title>
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- separate CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- main app container -->
+    <div class="app">
+
+        <!-- top navigation bar -->
+        <header class="navbar">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fab fa-instagram"></i>
+                    <span class="logo-text">Instagram</span>
+                </div>
+                <div class="nav-icons">
+                    <i class="fa-regular fa-compass"></i>
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-square-plus"></i>
+                    <i class="fa-regular fa-message"></i>
+                    <img class="nav-avatar" src="https://i.pravatar.cc/32?img=11" alt="avatar">
+                </div>
+            </div>
+        </header>
+
+        <!-- feed stories row -->
+        <div class="stories">
+            <div class="story">
+                <img src="https://i.pravatar.cc/80?img=1" alt="story" class="story-img">
+                <span class="story-label">your story</span>
+            </div>
+            <div class="story">
+                <img src="https://i.pravatar.cc/80?img=10" alt="story" class="story-img">
+                <span class="story-label">catlover</span>
+            </div>
+            <div class="story">
+                <img src="https://i.pravatar.cc/80?img=20" alt="story" class="story-img">
+                <span class="story-label">tech_daily</span>
+            </div>
+            <div class="story">
+                <img src="https://i.pravatar.cc/80?img=33" alt="story" class="story-img">
+                <span class="story-label">foodie</span>
+            </div>
+            <div class="story">
+                <img src="https://i.pravatar.cc/80?img=45" alt="story" class="story-img">
+                <span class="story-label">fitness</span>
+            </div>
+            <div class="story">
+                <img src="https://i.pravatar.cc/80?img=58" alt="story" class="story-img">
+                <span class="story-label">art_shop</span>
+            </div>
+            <div class="story">
+                <img src="https://i.pravatar.cc/80?img=64" alt="story" class="story-img">
+                <span class="story-label">travelbug</span>
+            </div>
+        </div>
+
+        <!-- feed posts -->
+        <div class="feed">
+
+            <!-- post 1 -->
+            <div class="post">
+                <div class="post-header">
+                    <img src="https://i.pravatar.cc/40?img=12" alt="avatar" class="post-avatar-img">
+                    <span class="post-username">puppy_life</span>
+                    <i class="fa-solid fa-ellipsis post-options"></i>
+                </div>
+                <div class="post-image">
+                    <img src="https://picsum.photos/seed/puppy/600/600" alt="post image" class="post-img">
+                </div>
+                <div class="post-actions">
+                    <i class="fa-regular fa-heart action"></i>
+                    <i class="fa-regular fa-comment action"></i>
+                    <i class="fa-regular fa-paper-plane action"></i>
+                    <i class="fa-regular fa-bookmark action save"></i>
+                </div>
+                <div class="post-likes"><i class="fa-solid fa-heart" style="color: #ed4956;"></i> 1,234 likes</div>
+                <div class="post-caption">
+                    <span class="caption-user">puppy_life</span>
+                    <span class="caption-text">sunny afternoon with my best friend 🐾</span>
+                </div>
+                <div class="post-comments">View all 14 comments</div>
+                <div class="post-time">2 HOURS AGO</div>
+            </div>
+
+            <!-- post 2 -->
+            <div class="post">
+                <div class="post-header">
+                    <img src="https://i.pravatar.cc/40?img=25" alt="avatar" class="post-avatar-img">
+                    <span class="post-username">plantmom</span>
+                    <i class="fa-solid fa-ellipsis post-options"></i>
+                </div>
+                <div class="post-image">
+                    <img src="https://picsum.photos/seed/plant/600/600" alt="post image" class="post-img">
+                </div>
+                <div class="post-actions">
+                    <i class="fa-regular fa-heart action"></i>
+                    <i class="fa-regular fa-comment action"></i>
+                    <i class="fa-regular fa-paper-plane action"></i>
+                    <i class="fa-regular fa-bookmark action save"></i>
+                </div>
+                <div class="post-likes"><i class="fa-solid fa-heart" style="color: #ed4956;"></i> 892 likes</div>
+                <div class="post-caption">
+                    <span class="caption-user">plantmom</span>
+                    <span class="caption-text">new leaf unfurling • patience pays off</span>
+                </div>
+                <div class="post-comments">View all 8 comments</div>
+                <div class="post-time">4 HOURS AGO</div>
+            </div>
+
+            <!-- post 3 -->
+            <div class="post">
+                <div class="post-header">
+                    <img src="https://i.pravatar.cc/40?img=36" alt="avatar" class="post-avatar-img">
+                    <span class="post-username">coffee_brew</span>
+                    <i class="fa-solid fa-ellipsis post-options"></i>
+                </div>
+                <div class="post-image">
+                    <img src="https://picsum.photos/seed/coffee/600/600" alt="post image" class="post-img">
+                </div>
+                <div class="post-actions">
+                    <i class="fa-regular fa-heart action"></i>
+                    <i class="fa-regular fa-comment action"></i>
+                    <i class="fa-regular fa-paper-plane action"></i>
+                    <i class="fa-regular fa-bookmark action save"></i>
+                </div>
+                <div class="post-likes"><i class="fa-solid fa-heart" style="color: #ed4956;"></i> 2,001 likes</div>
+                <div class="post-caption">
+                    <span class="caption-user">coffee_brew</span>
+                    <span class="caption-text">morning ritual • flat white &amp; calm</span>
+                </div>
+                <div class="post-comments">View all 21 comments</div>
+                <div class="post-time">6 HOURS AGO</div>
+            </div>
+        </div>
+
+        <!-- bottom tab bar -->
+        <footer class="bottom-tabs">
+            <i class="fa-solid fa-house tab active"></i>
+            <i class="fa-regular fa-compass tab"></i>
+            <i class="fa-regular fa-square-plus tab"></i>
+            <i class="fa-regular fa-heart tab"></i>
+            <img src="https://i.pravatar.cc/28?img=11" alt="profile" class="tab-avatar">
+        </footer>
+    </div>
+
+</body>
+</html>
